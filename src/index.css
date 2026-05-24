@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Additional theme colors if needed matching Vivid Logic palette */
+  --color-brand-bg: #131313;
+  --color-brand-surface: #1e1d1d;
+  --color-brand-surface-high: #2a2a2a;
+  --color-brand-outline: #aa8987;
+  --color-brand-outline-variant: #5a403e;
+  --color-brand-coral: #ff5656;
+  --color-brand-coral-dim: #ffb3ae;
+  --color-brand-orange: #ffb780;
+  --color-brand-pink: #ffb4a3;
+  --color-brand-text: #e5e2e1;
+}
+
+/* Custom scrollbar styling to fit the dark minimalist aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #353534;
+}
+

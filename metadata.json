@@ -1,0 +1,6 @@
+{
+  "name": "Cost Planner",
+  "description": "An interactive, premium project estimation calculator and budget visualizer built on top of high-performance design guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
